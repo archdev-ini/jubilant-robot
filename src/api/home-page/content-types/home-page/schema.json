@@ -1,0 +1,28 @@
+{
+  "kind": "singleType",
+  "collectionName": "home_pages",
+  "info": {
+    "singularName": "home-page",
+    "pluralName": "home-pages",
+    "displayName": "Home Page",
+    "description": "Dynamic content for the landing page"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroHeadline": {
+      "type": "text"
+    },
+    "heroTagline": {
+      "type": "text"
+    },
+    "aboutHeading": {
+      "type": "text"
+    },
+    "aboutText": {
+      "type": "richtext"
+    }
+  }
+}
